@@ -941,30 +941,37 @@
   }
 
   // ---------- 全画面広告（Android アプリのみ） ----------
-  // 「開店する」（トップ・あそびかたから）、「トップへ」（あそびかた・ポーズ・結果から）、
-  // ポーズ画面からの「再開」、結果画面の「もう一度」のたびに毎回出す
+  // AdMob の「パブリッシャーのコンテンツより広告が多い」への対策として、出すのは
+  // 1 ゲームを遊び終えたあと、結果画面の「もう一度」「トップへ」を押したときだけ。
+  // さらに前の広告（起動直後は起動時）から AD_INTERVAL 以上たっていなければ出さない。
+  // 開店・あそびかた・ポーズからの再開やトップへでは出さない（遊ばないまま広告が続かないように）
+  const AD_INTERVAL = 3 * 60 * 1000;
+  let lastAdAt = Date.now();
   let adBusy = false;
+  function adDue() { return Date.now() - lastAdAt >= AD_INTERVAL; }
   async function withInterstitial(next) {
     if (adBusy) return;
-    if (Ads.available) {
+    if (Ads.available && adDue()) {
       adBusy = true;
       el.overlay.classList.add('busy');
       updateBanner();
       await Ads.showInterstitial(3000);
+      lastAdAt = Date.now();
       el.overlay.classList.remove('busy');
       adBusy = false;
     }
     next();
   }
-  function play() { withInterstitial(startGame); }
+  function play() { startGame(); }
   function goTop() {
-    withInterstitial(() => {
-      if (state) { state.running = false; state.paused = false; state.offering = false; }
-      BGM.stop();
-      stopContinueTimer();
-      setScreen('top');
-    });
+    if (state) { state.running = false; state.paused = false; state.offering = false; }
+    BGM.stop();
+    stopContinueTimer();
+    setScreen('top');
   }
+  // 結果画面のボタンだけ、全画面広告を挟む（間隔が空いていれば）
+  function playAgain() { withInterstitial(startGame); }
+  function goTopFromResult() { withInterstitial(goTop); }
   function pauseGame() {
     if (screen !== 'game' || !state.running || state.offering) return;
     state.paused = true;
@@ -972,17 +979,15 @@
     setScreen('pause');
   }
   function resume() {
-    withInterstitial(() => {
-      if (screen !== 'pause') return;
-      state.paused = false;
-      setScreen('game');
-      BGM.start();
-    });
+    if (screen !== 'pause') return;
+    state.paused = false;
+    setScreen('game');
+    BGM.start();
   }
 
-  // ---------- バナー広告：トップ・あそびかた・ポーズ・結果画面だけ（プレイ中は鍋と重なるので出さない） ----------
+  // ---------- バナー広告：あそびかた・結果画面だけ（中身のある画面に限る。トップ・ポーズ・プレイ中は出さない） ----------
   function updateBanner() {
-    Ads.setBanner(!adBusy && ['top', 'howto', 'pause', 'result'].includes(screen));
+    Ads.setBanner(!adBusy && ['howto', 'result'].includes(screen));
   }
 
   // ---------- リワード広告のチート：評判（♥）が尽きたら、広告を見て ♥1 で営業を続ける ----------
@@ -1034,6 +1039,7 @@
     cont.busy = true;
     renderContinue();
     const result = await Ads.showRewarded();
+    if (result !== 'unavailable') lastAdAt = Date.now(); // リワードを見たら、その直後に全画面広告を続けない
     cont.busy = false;
     if (screen !== 'continue') return;
     if (result === 'unavailable') {
@@ -1152,8 +1158,8 @@
       </div>`;
     setupShare();
     setActions([
-      { label: T().again, primary: true, onClick: play },
-      { label: T().toTop, onClick: goTop },
+      { label: T().again, primary: true, onClick: playAgain },
+      { label: T().toTop, onClick: goTopFromResult },
     ]);
   }
 
