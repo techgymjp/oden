@@ -42,122 +42,34 @@
   // ============================================================
   //  言語（日本語 / English）
   // ============================================================
-  const NAMES_EN = {
-    chikuwa: 'Chikuwa', tamago: 'Egg', konnyaku: 'Konnyaku', daikon: 'Daikon',
-    hanpen: 'Hanpen', atsuage: 'Fried tofu', gyusuji: 'Beef tendon', cabbage: 'Cabbage roll',
-  };
-  const STR = {
-    ja: {
-      docTitle: 'おでんつんつん',
-      title: 'おでん<span>つんつん</span>',
-      sales: '売上', time: 'のこり', rep: '評判',
-      mute: '音のオン・オフ', langBtn: 'EN', langAria: 'Switch to English',
-      counter: 'お客さん', potAria: 'おでん鍋',
-      hint: 'ツンツンできるのは真ん中の一番上の具だけ。下の段の具は隙間から見えます。煮え具合は見た目ではわかりません。',
-      full: '鍋が満杯！ 注文を受けられません',
-      rules: [
-        '開店時、鍋には<b>煮えた具が6つ</b>仕込んであり、最初のお客さんはそれを注文します。',
-        'お客さんが注文すると、その具が鍋に入ります。',
-        '具は3段まで重なります。ツンツンできるのは<b>一番上（真ん中）の具だけ</b>。下の段は隙間から見えます。',
-        '具は<b>煮えても見た目が変わりません</b>。具ごとに煮える時間が違います。',
-        '仕切りをタップして串で<b>ツンツン</b>。注文があって煮えていれば提供できます。',
-        '同じ具は<b>1秒以上</b>あけてツンツン。つつきすぎると無効＆やり直し。',
-        '<b>ハズレのツンツン</b>（まだ固い・注文なし・つつきすぎ・からっぽ）は、お客さんがイライラして待ってくれる時間が減ります。',
-        '待たせすぎるとお客さんが帰って評判ダウン。♥が無くなると閉店です。',
-        '連続で出すとコンボボーナス、早く出すほどチップが増えます。',
-      ],
-      bestSales: (v) => `ベスト売上：¥${v}`,
-      start: '開店する', again: 'もう一度',
-      tagline: '見た目じゃわからない！<br>煮えたおでんを串でツンツンして出そう',
-      play: '開店する', howto: 'あそびかた', toTop: 'トップへ', resume: '再開する',
-      paused: '一時停止中', pauseAria: '一時停止',
-      privacy: 'プライバシーポリシー', privacyUrl: 'https://techgym.jp/privacy-policy/', adSettings: '広告の設定',
-      contTitle: '評判が尽きた…', contMsg: '広告を見ると評判が ♥1 つ戻り、営業を続けられます',
-      contLeft: (n) => `あと ${n} 回使えます`,
-      contWatch: '▶ 広告を見て続ける', contNo: (s) => `やめる（${s}）`,
-      contLoading: '広告を読み込み中…', contFail: '広告を読み込めませんでした',
-      contDone: '評判が戻った！ 営業再開！',
-      continues: (n) => `コンティニュー：${n} 回`,
-      getApp: '📱 Android アプリ版（Google Play）',
-      closed: '評判が落ちて閉店…', done: '本日の営業終了！',
-      resSales: '売上', newBest: 'ベスト更新！', best: (v) => `ベスト：¥${v}`,
-      served: (n) => `提供した具：${n} 個`,
-      happy: (h) => `満足したお客さん：${h} 人`, angry: (a) => `怒って帰ったお客さん：${a} 人`,
-      share: '📣 結果をシェア', shareX: '𝕏 でポスト', copied: '✅ コピーしました',
-      copyPrompt: 'この文章をコピーしてシェアしてください',
-      shareText: (score, stay, served, happy, cont) =>
-        `おでんつんつんで売上 ¥${score}（${stay}）\n提供 ${served} 個・満足したお客さん ${happy} 人${cont ? `・コンティニュー ${cont} 回` : ''}\n#おでんつんつん`,
-      stayClosed: (sec) => `${sec}秒で閉店…`, stayDone: '完走！',
-      empty: 'からっぽ', tooFast: 'つつきすぎ！', noOrder: '注文なし', raw: 'まだ固い…',
-      combo: (n) => ` ${n}連`,
-      order: (names) => `ご注文：${names.join('・')}`,
-      thanks: 'まいど！', tip: (v) => `まいど！ チップ ¥${v}`,
-      angryLeft: 'お客さんが怒って帰った…（具は鍋に残る）',
-      welcome: 'いらっしゃいませ！', welcomeFull: 'いらっしゃいませ！ 満席です！',
-      slot: (i, names) => `仕切り${i}：${names.length ? names.join('の下に') : '空'}`,
-      dbgLayer: (k, name, cooked) => `${k}段目 ${name} ${cooked ? '煮' : '生'}`, dbgEmpty: '空',
-    },
-    en: {
-      docTitle: 'Oden Tsun-Tsun',
-      title: 'Oden <span>Tsun-Tsun</span>',
-      sales: 'Sales', time: 'Time', rep: 'Rating',
-      mute: 'Sound on/off', langBtn: '日本語', langAria: '日本語に切り替え',
-      counter: 'Customers', potAria: 'Oden pot',
-      hint: 'You can only poke the top item in the center. Lower layers peek out from the edges. You can\'t tell if it\'s cooked just by looking.',
-      full: 'Pot is full! No more orders',
-      rules: [
-        'At opening, the pot already holds <b>6 cooked items</b>, and the first customers order exactly those.',
-        'When a customer orders, those items go into the pot.',
-        'Items stack up to 3 layers. You can only poke <b>the top one (center)</b>; lower layers peek out from the edges.',
-        'Items <b>look the same whether cooked or not</b>. Each kind takes a different time to cook.',
-        'Tap a compartment to <b>poke</b> it with a skewer. If it\'s ordered and cooked, it\'s served!',
-        'Wait <b>at least 1 second</b> between pokes on the same item. Poking too fast fails and resets the wait.',
-        '<b>Bad pokes</b> (not yet / no order / too fast / empty) annoy customers and shorten their patience.',
-        'Keep customers waiting too long and they storm off, lowering your rating. Lose all ♥ and the shop closes.',
-        'Serve in a row for combo bonuses. Serve fast for bigger tips.',
-      ],
-      bestSales: (v) => `Best sales: ¥${v}`,
-      start: 'Open shop', again: 'Play again',
-      tagline: 'They all look the same!<br>Poke the oden and serve what\'s cooked',
-      play: 'Open shop', howto: 'How to play', toTop: 'Top', resume: 'Resume',
-      paused: 'Paused', pauseAria: 'Pause',
-      privacy: 'Privacy policy', privacyUrl: 'https://techgym.jp/privacy-policy-en/', adSettings: 'Ad settings',
-      contTitle: 'Your rating hit zero…', contMsg: 'Watch an ad to get ♥1 back and keep the shop open',
-      contLeft: (n) => `${n} left`,
-      contWatch: '▶ Watch ad & continue', contNo: (s) => `No thanks (${s})`,
-      contLoading: 'Loading ad…', contFail: 'Couldn\'t load an ad',
-      contDone: 'Rating restored! Back to work!',
-      continues: (n) => `Continues: ${n}`,
-      getApp: '📱 Get the Android app (Google Play)',
-      closed: 'Your rating hit zero. Shop closed…', done: "That's a wrap for today!",
-      resSales: 'Sales', newBest: 'New best!', best: (v) => `Best: ¥${v}`,
-      served: (n) => `Items served: ${n}`,
-      happy: (h) => `Happy customers: ${h}`, angry: (a) => `Angry customers: ${a}`,
-      share: '📣 Share result', shareX: 'Post on 𝕏', copied: '✅ Copied!',
-      copyPrompt: 'Copy this text to share',
-      shareText: (score, stay, served, happy, cont) =>
-        `I made ¥${score} in Oden Tsun-Tsun (${stay})\nServed ${served} items · ${happy} happy customers${cont ? ` · ${cont} continue${cont > 1 ? 's' : ''}` : ''}\n#OdenTsunTsun #おでんつんつん`,
-      stayClosed: (sec) => `closed after ${sec}s…`, stayDone: 'made it to closing!',
-      empty: 'Empty', tooFast: 'Too fast!', noOrder: 'No order', raw: 'Not yet…',
-      combo: (n) => ` x${n}`,
-      order: (names) => `Order: ${names.join(', ')}`,
-      thanks: 'Thank you!', tip: (v) => `Thank you! Tip ¥${v}`,
-      angryLeft: 'A customer stormed off… (items stay)',
-      welcome: 'Welcome!', welcomeFull: 'Welcome! Full house!',
-      slot: (i, names) => `Slot ${i}: ${names.length ? names.join(', then ') : 'empty'}`,
-      dbgLayer: (k, name, cooked) => `L${k} ${name} ${cooked ? 'done' : 'raw'}`, dbgEmpty: 'empty',
-    },
-  };
-
+  // ============================================================
+  //  言語（15 言語）。文言は lang/<言語>.js にあり、window.ODEN_LANG に入っている
+  // ============================================================
+  const LANGS = ['ja', 'en', 'es', 'pt', 'de', 'fr', 'it', 'ko', 'zh-TW', 'id', 'ru', 'vi', 'tr', 'th', 'ar'];
+  const STR = window.ODEN_LANG || {};
+  // 端末の言語コード（ja-JP, pt-BR, zh-Hant-TW, in など）を、このゲームの言語に合わせる
+  function matchLang(code) {
+    if (!code) return null;
+    const c = String(code).toLowerCase();
+    if (c.startsWith('zh')) return 'zh-TW'; // 中国語は繁体字版に
+    const base = c.split(/[-_]/)[0];
+    if (base === 'in') return 'id'; // 古いインドネシア語のコード
+    return LANGS.includes(base) && STR[base] ? base : null;
+  }
   function detectLang() {
     const q = new URLSearchParams(location.search).get('lang');
-    if (q === 'ja' || q === 'en') return q;
-    try { const v = localStorage.getItem('oden-lang'); if (v === 'ja' || v === 'en') return v; } catch (_) { /* noop */ }
-    return (navigator.language || 'ja').toLowerCase().startsWith('ja') ? 'ja' : 'en';
+    const fromQ = q === 'zh-TW' ? q : matchLang(q);
+    if (fromQ) return fromQ;
+    try { const v = localStorage.getItem('oden-lang'); if (v && STR[v]) return v; } catch (_) { /* noop */ }
+    for (const c of navigator.languages || [navigator.language]) {
+      const m = matchLang(c);
+      if (m) return m;
+    }
+    return 'en';
   }
   let lang = detectLang();
-  const T = () => STR[lang];
-  const tn = (type) => (lang === 'en' ? NAMES_EN[type] : TYPES[type].name);
+  const T = () => STR[lang] || STR.en;
+  const tn = (type) => (T().names && T().names[type]) || TYPES[type].name;
 
   // ツンツンした時の音の高さ（やわらかい具は低く、弾力のある具は高く）
   const POKE_PITCH = {
@@ -192,7 +104,7 @@
     score: $('score'), time: $('time'), hearts: $('hearts'), mute: $('mute'),
     seats: $('seats'), pot: $('pot'), toast: $('toast'), full: $('full'),
     overlay: $('overlay'), panelBody: $('panel-body'), actions: $('panel-actions'), pause: $('pause'),
-    langBtns: document.querySelectorAll('[data-lang-toggle]'),
+    langSelect: $('lang-select'),
   };
 
   // ============================================================
@@ -1180,7 +1092,12 @@
     document.title = T().docTitle;
     document.querySelectorAll('[data-i18n]').forEach((n) => { n.innerHTML = T()[n.dataset.i18n]; });
     document.querySelectorAll('[data-i18n-aria]').forEach((n) => { n.setAttribute('aria-label', T()[n.dataset.i18nAria]); });
-    el.langBtns.forEach((b) => { b.textContent = T().langBtn; b.setAttribute('aria-label', T().langAria); });
+    document.documentElement.dir = T().rtl ? 'rtl' : 'ltr';
+    if (!el.langSelect.options.length) {
+      for (const l of LANGS) if (STR[l]) el.langSelect.add(new Option(STR[l].label, l));
+    }
+    el.langSelect.value = lang;
+    el.langSelect.setAttribute('aria-label', T().langAria);
     if (state) {
       state.seats.forEach((c) => { if (c) c.dirty = true; });
       state.slotKeys.fill('');
@@ -1227,11 +1144,13 @@
     else if (screen === 'game' && state && state.running && !state.paused) BGM.start();
   });
 
-  el.langBtns.forEach((b) => b.addEventListener('click', () => {
-    lang = lang === 'ja' ? 'en' : 'ja';
+  // タイトル画面などのプルダウンで言語を選ぶ
+  el.langSelect.addEventListener('change', () => {
+    if (!STR[el.langSelect.value]) return;
+    lang = el.langSelect.value;
     try { localStorage.setItem('oden-lang', lang); } catch (_) { /* noop */ }
     applyLang();
-  }));
+  });
 
   window.addEventListener('resize', fitPot);
 

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- タイ語の端末でのアプリ名（ホーム画面に出る短い名前） -->
+    <string name="app_name">ร้านโอเด้ง</string>
+    <string name="title_activity_main">ร้านโอเด้ง</string>
+</resources>

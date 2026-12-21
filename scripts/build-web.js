@@ -6,7 +6,7 @@ const root = path.join(__dirname, '..');
 const out = path.join(root, 'www');
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out);
-for (const item of ['index.html', 'style.css', 'game.js', 'ads.js']) {
+for (const item of ['index.html', 'style.css', 'game.js', 'ads.js', 'lang']) {
   const src = path.join(root, item);
   if (fs.existsSync(src)) fs.cpSync(src, path.join(out, item), { recursive: true });
 }
@@ -21,7 +21,8 @@ for (const file of ['index.html', 'game.js', 'style.css']) {
     .replace(/[ \t]*<!-- web-only -->[\s\S]*?<!-- \/web-only -->[^\n]*\n?/g, '');
   fs.writeFileSync(p, text);
 }
-for (const file of fs.readdirSync(out)) {
+for (const file of fs.readdirSync(out, { recursive: true })) {
+  if (fs.statSync(path.join(out, file)).isDirectory()) continue;
   const text = fs.readFileSync(path.join(out, file), 'utf8');
   if (/play\.google\.com|web-only/.test(text)) {
     console.error(`Web 版だけの部分が ${file} に残っています（web-only の目印を確認してください）`);

@@ -24,7 +24,7 @@ html, body {
   height: 100%;
   background: radial-gradient(ellipse at top, #4a3020 0%, var(--bg) 70%);
   color: var(--paper);
-  font-family: "M PLUS Rounded 1c", "Hiragino Maru Gothic ProN", "Yu Gothic", sans-serif;
+  font-family: "M PLUS Rounded 1c", "Noto Sans", "Noto Sans KR", "Noto Sans TC", "Noto Sans Thai", "Noto Sans Arabic", "Hiragino Maru Gothic ProN", "Yu Gothic", sans-serif;
   -webkit-tap-highlight-color: transparent;
   overscroll-behavior: none;
 }
@@ -53,8 +53,17 @@ body { overflow-x: hidden; }
   border-radius: 14px;
   padding: 8px 12px;
 }
-.icon-btn.panel-lang { position: absolute; top: 10px; right: 10px; height: 30px; background: rgba(0, 0, 0, .08); color: var(--ink); }
-.icon-btn.lang-btn { width: auto; min-width: 40px; padding: 0 10px; font-size: 13px; font-weight: 800; font-family: inherit; white-space: nowrap; }
+/* 言語のプルダウン（タイトル・あそびかた・ポーズ・結果のパネル右上。右から左の言語では左上） */
+.lang-select {
+  position: absolute; top: 10px; inset-inline-end: 10px;
+  height: 32px; max-width: 46%;
+  padding: 0 26px 0 10px;
+  border: 0; border-radius: 10px;
+  background: rgba(0, 0, 0, .08) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%235e3b20'/%3E%3C/svg%3E") no-repeat right 10px center;
+  color: var(--ink); font: inherit; font-size: 13px; font-weight: 800;
+  appearance: none; -webkit-appearance: none; cursor: pointer;
+}
+[dir="rtl"] .lang-select { padding: 0 10px 0 26px; background-position: left 10px center; }
 .hud-item { display: flex; flex-direction: column; line-height: 1.1; }
 .hud-label { font-size: 11px; color: #d6b996; }
 .hud-value { font-size: 20px; font-weight: 800; font-variant-numeric: tabular-nums; }
@@ -277,10 +286,17 @@ body { overflow-x: hidden; }
   position: absolute;
   left: 50%; top: 40%;
   transform: translate(-50%, -50%);
-  white-space: nowrap;
+  /* 右から左の言語でも「+¥120 x3」などの金額が逆向きにならないよう、向きは中身の文字で決める */
+  unicode-bidi: plaintext;
+  /* 言語によっては長いので、仕切りの幅に収まらなければ 2 行に折り返す */
+  width: max-content;
+  max-width: 94%;
+  text-align: center;
+  line-height: 1.2;
   font-weight: 800;
   font-size: 15px;
-  padding: 3px 8px;
+  padding: 3px 6px;
+  box-sizing: border-box;
   border-radius: 8px;
   background: rgba(30, 18, 10, .85);
   color: #fff;
@@ -371,7 +387,7 @@ body { overflow-x: hidden; }
   color: var(--wood-dark);
 }
 .title span { color: var(--accent); }
-.rules { text-align: left; font-size: 14px; line-height: 1.7; padding-left: 1.2em; margin: 8px 0 14px; }
+.rules { text-align: start; font-size: 14px; line-height: 1.7; padding-inline-start: 1.2em; padding-inline-end: 0; margin: 8px 0 14px; }
 .rules b { color: var(--accent); }
 .menu {
   display: grid;
@@ -461,6 +477,9 @@ body { overflow-x: hidden; }
 }
 /* 画面の低いスマホ：説明文を隠して席を詰める */
 @media (max-height: 720px) {
+  .result { line-height: 1.55; margin-bottom: 10px; }
+  .result .big { font-size: 30px; }
+  .panel .title { font-size: 30px; margin-bottom: 6px; }
   :root { --want: 22px; --face: 24px; --seat-h: 92px; }
   #app { gap: 8px; padding-top: 8px; padding-bottom: 8px; }
   .pot-hint { display: none; }

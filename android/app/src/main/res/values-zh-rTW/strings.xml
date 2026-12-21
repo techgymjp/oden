@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- 中国語（繁体字）の端末でのアプリ名（ホーム画面に出る短い名前） -->
+    <string name="app_name">關東煮戳戳樂</string>
+    <string name="title_activity_main">關東煮戳戳樂</string>
+</resources>
