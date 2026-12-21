@@ -100,6 +100,7 @@ AdMob のアプリ ID は `android/app/src/main/res/values/strings.xml` の `adm
 動作確認用 APK はどれもテスト広告、Google Play 用の AAB は本番の広告です。
 
 Google Play のストア掲載情報（日英の紹介文・スクリーンショット・フィーチャーグラフィック・アイコン）の下書きは `docs/store/` にあります（`docs/store/listing.md` から読んでください）。
+15 言語のストア画像（各言語のゲーム画面で撮影、見出し入り）は `docs/store/play/<locale>/`（`screenshots/1.jpg`〜`5.jpg`、`feature-graphic.png`）にあり、見出しの一覧は `docs/store/play/captions.json` です。同じ画像を fastlane 用に `fastlane/metadata/android/<locale>/images/` にも置いています。
 
 手元で試すとき: `npm install` → `npm run android:sync` → `npm run android:open`（Android Studio が必要）。
 アイコンと起動画面は `assets/` の元画像から `npx @capacitor/assets generate --android` で生成しています。

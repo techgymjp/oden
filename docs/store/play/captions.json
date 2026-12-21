@@ -1,0 +1,557 @@
+{
+ "ja-JP": {
+  "title_on_google_play": "おでんつんつん：コンビニおでん屋さんゲーム",
+  "game_language": "ja",
+  "font": "M PLUS Rounded 1c",
+  "screenshots": [
+   {
+    "file": "screenshots/1.jpg",
+    "scene": "2-serve（煮えた具が光って提供・コンボ）",
+    "caption": "ツンツンして出す料理ゲーム！"
+   },
+   {
+    "file": "screenshots/2.jpg",
+    "scene": "3-layers（3段の鍋で「まだ固い」・イライラ）",
+    "caption": "見た目は同じ。煮えてる？まだ？"
+   },
+   {
+    "file": "screenshots/3.jpg",
+    "scene": "1-title（トップ画面・8種類の具）",
+    "caption": "8種類のおでん、煮える時間はバラバラ"
+   },
+   {
+    "file": "screenshots/4.jpg",
+    "scene": "5-result（結果画面・売上）",
+    "caption": "お店を回して売上記録を更新"
+   },
+   {
+    "file": "screenshots/5.jpg",
+    "scene": "4-howto（あそびかた）",
+    "caption": "タップだけの簡単お店経営ゲーム"
+   }
+  ],
+  "feature_graphic": {
+   "file": "feature-graphic.png",
+   "title": "おでんつんつん：コンビニおでん屋さんゲーム",
+   "tagline": "ツンツンして出す料理ゲーム！"
+  }
+ },
+ "en-US": {
+  "title_on_google_play": "Oden Stall Sim: Japanese Food",
+  "game_language": "en",
+  "font": "Noto Sans",
+  "screenshots": [
+   {
+    "file": "screenshots/1.jpg",
+    "scene": "2-serve（煮えた具が光って提供・コンボ）",
+    "caption": "Japanese cooking game: poke & serve!"
+   },
+   {
+    "file": "screenshots/2.jpg",
+    "scene": "3-layers（3段の鍋で「まだ固い」・イライラ）",
+    "caption": "They all look the same. Cooked yet?"
+   },
+   {
+    "file": "screenshots/3.jpg",
+    "scene": "1-title（トップ画面・8種類の具）",
+    "caption": "8 oden foods, each with its own cook time"
+   },
+   {
+    "file": "screenshots/4.jpg",
+    "scene": "5-result（結果画面・売上）",
+    "caption": "Run your food stall and beat your sales record"
+   },
+   {
+    "file": "screenshots/5.jpg",
+    "scene": "4-howto（あそびかた）",
+    "caption": "Easy one-tap restaurant game"
+   }
+  ],
+  "feature_graphic": {
+   "file": "feature-graphic.png",
+   "title": "Oden Stall Sim: Japanese Food",
+   "tagline": "Japanese cooking game: poke & serve!"
+  }
+ },
+ "es-419": {
+  "title_on_google_play": "Puesto de Oden: Sabor japonés",
+  "game_language": "es",
+  "font": "Noto Sans",
+  "screenshots": [
+   {
+    "file": "screenshots/1.jpg",
+    "scene": "2-serve（煮えた具が光って提供・コンボ）",
+    "caption": "¡Juego de cocina japonesa: pincha y sirve!"
+   },
+   {
+    "file": "screenshots/2.jpg",
+    "scene": "3-layers（3段の鍋で「まだ固い」・イライラ）",
+    "caption": "Todo se ve igual… ¿ya está cocido?"
+   },
+   {
+    "file": "screenshots/3.jpg",
+    "scene": "1-title（トップ画面・8種類の具）",
+    "caption": "8 comidas de oden, cada una con su tiempo"
+   },
+   {
+    "file": "screenshots/4.jpg",
+    "scene": "5-result（結果画面・売上）",
+    "caption": "Atiende tu puesto y supera tu récord de ventas"
+   },
+   {
+    "file": "screenshots/5.jpg",
+    "scene": "4-howto（あそびかた）",
+    "caption": "Juego de restaurante fácil: solo toca"
+   }
+  ],
+  "feature_graphic": {
+   "file": "feature-graphic.png",
+   "title": "Puesto de Oden: Sabor japonés",
+   "tagline": "¡Juego de cocina japonesa: pincha y sirve!"
+  }
+ },
+ "pt-BR": {
+  "title_on_google_play": "Barraca de Oden: Sabor Japonês",
+  "game_language": "pt",
+  "font": "Noto Sans",
+  "screenshots": [
+   {
+    "file": "screenshots/1.jpg",
+    "scene": "2-serve（煮えた具が光って提供・コンボ）",
+    "caption": "Jogo de culinária japonesa: espete e sirva!"
+   },
+   {
+    "file": "screenshots/2.jpg",
+    "scene": "3-layers（3段の鍋で「まだ固い」・イライラ）",
+    "caption": "Tudo parece igual… já está cozido?"
+   },
+   {
+    "file": "screenshots/3.jpg",
+    "scene": "1-title（トップ画面・8種類の具）",
+    "caption": "8 comidas de oden, cada uma no seu tempo"
+   },
+   {
+    "file": "screenshots/4.jpg",
+    "scene": "5-result（結果画面・売上）",
+    "caption": "Cuide da sua barraca e bata seu recorde de vendas"
+   },
+   {
+    "file": "screenshots/5.jpg",
+    "scene": "4-howto（あそびかた）",
+    "caption": "Jogo de restaurante fácil: é só tocar"
+   }
+  ],
+  "feature_graphic": {
+   "file": "feature-graphic.png",
+   "title": "Barraca de Oden: Sabor Japonês",
+   "tagline": "Jogo de culinária japonesa: espete e sirva!"
+  }
+ },
+ "de-DE": {
+  "title_on_google_play": "Oden-Stand: Japan-Food-Spiel",
+  "game_language": "de",
+  "font": "Noto Sans",
+  "screenshots": [
+   {
+    "file": "screenshots/1.jpg",
+    "scene": "2-serve（煮えた具が光って提供・コンボ）",
+    "caption": "Japanisches Kochspiel: piksen & servieren!"
+   },
+   {
+    "file": "screenshots/2.jpg",
+    "scene": "3-layers（3段の鍋で「まだ固い」・イライラ）",
+    "caption": "Alles sieht gleich aus … schon gar?"
+   },
+   {
+    "file": "screenshots/3.jpg",
+    "scene": "1-title（トップ画面・8種類の具）",
+    "caption": "8 Oden-Sorten, jede mit eigener Garzeit"
+   },
+   {
+    "file": "screenshots/4.jpg",
+    "scene": "5-result（結果画面・売上）",
+    "caption": "Führe deinen Imbiss und knack deinen Umsatzrekord"
+   },
+   {
+    "file": "screenshots/5.jpg",
+    "scene": "4-howto（あそびかた）",
+    "caption": "Einfaches Restaurant-Spiel: nur tippen"
+   }
+  ],
+  "feature_graphic": {
+   "file": "feature-graphic.png",
+   "title": "Oden-Stand: Japan-Food-Spiel",
+   "tagline": "Japanisches Kochspiel: piksen & servieren!"
+  }
+ },
+ "fr-FR": {
+  "title_on_google_play": "Stand d'Oden : cuisine nippone",
+  "game_language": "fr",
+  "font": "Noto Sans",
+  "screenshots": [
+   {
+    "file": "screenshots/1.jpg",
+    "scene": "2-serve（煮えた具が光って提供・コンボ）",
+    "caption": "Jeu de cuisine japonaise : piquez et servez !"
+   },
+   {
+    "file": "screenshots/2.jpg",
+    "scene": "3-layers（3段の鍋で「まだ固い」・イライラ）",
+    "caption": "Tout se ressemble… est-ce cuit ?"
+   },
+   {
+    "file": "screenshots/3.jpg",
+    "scene": "1-title（トップ画面・8種類の具）",
+    "caption": "8 ingrédients d’oden, chacun son temps de cuisson"
+   },
+   {
+    "file": "screenshots/4.jpg",
+    "scene": "5-result（結果画面・売上）",
+    "caption": "Gérez votre stand et battez votre record de ventes"
+   },
+   {
+    "file": "screenshots/5.jpg",
+    "scene": "4-howto（あそびかた）",
+    "caption": "Jeu de restaurant simple : il suffit de toucher"
+   }
+  ],
+  "feature_graphic": {
+   "file": "feature-graphic.png",
+   "title": "Stand d'Oden : cuisine nippone",
+   "tagline": "Jeu de cuisine japonaise : piquez et servez !"
+  }
+ },
+ "it-IT": {
+  "title_on_google_play": "Oden: chiosco giapponese",
+  "game_language": "it",
+  "font": "Noto Sans",
+  "screenshots": [
+   {
+    "file": "screenshots/1.jpg",
+    "scene": "2-serve（煮えた具が光って提供・コンボ）",
+    "caption": "Gioco di cucina giapponese: infilza e servi!"
+   },
+   {
+    "file": "screenshots/2.jpg",
+    "scene": "3-layers（3段の鍋で「まだ固い」・イライラ）",
+    "caption": "Sembrano tutti uguali… è già cotto?"
+   },
+   {
+    "file": "screenshots/3.jpg",
+    "scene": "1-title（トップ画面・8種類の具）",
+    "caption": "8 tipi di oden, ognuno coi suoi tempi"
+   },
+   {
+    "file": "screenshots/4.jpg",
+    "scene": "5-result（結果画面・売上）",
+    "caption": "Gestisci il chiosco e batti il tuo record di incassi"
+   },
+   {
+    "file": "screenshots/5.jpg",
+    "scene": "4-howto（あそびかた）",
+    "caption": "Gioco di ristorante facile: basta un tocco"
+   }
+  ],
+  "feature_graphic": {
+   "file": "feature-graphic.png",
+   "title": "Oden: chiosco giapponese",
+   "tagline": "Gioco di cucina giapponese: infilza e servi!"
+  }
+ },
+ "ko-KR": {
+  "title_on_google_play": "오뎅 콕콕: 편의점 오뎅 가게 게임",
+  "game_language": "ko",
+  "font": "Noto Sans KR",
+  "screenshots": [
+   {
+    "file": "screenshots/1.jpg",
+    "scene": "2-serve（煮えた具が光って提供・コンボ）",
+    "caption": "콕콕 찔러서 내는 요리 게임!"
+   },
+   {
+    "file": "screenshots/2.jpg",
+    "scene": "3-layers（3段の鍋で「まだ固い」・イライラ）",
+    "caption": "겉보기엔 똑같아요… 다 익었을까?"
+   },
+   {
+    "file": "screenshots/3.jpg",
+    "scene": "1-title（トップ画面・8種類の具）",
+    "caption": "오뎅 재료 8가지, 익는 시간은 제각각"
+   },
+   {
+    "file": "screenshots/4.jpg",
+    "scene": "5-result（結果画面・売上）",
+    "caption": "가게를 운영하고 매출 기록에 도전"
+   },
+   {
+    "file": "screenshots/5.jpg",
+    "scene": "4-howto（あそびかた）",
+    "caption": "탭만 하면 되는 쉬운 가게 경영 게임"
+   }
+  ],
+  "feature_graphic": {
+   "file": "feature-graphic.png",
+   "title": "오뎅 콕콕: 편의점 오뎅 가게 게임",
+   "tagline": "콕콕 찔러서 내는 요리 게임!"
+  }
+ },
+ "zh-TW": {
+  "title_on_google_play": "關東煮戳戳樂：便利商店關東煮",
+  "game_language": "zh-TW",
+  "font": "Noto Sans TC",
+  "screenshots": [
+   {
+    "file": "screenshots/1.jpg",
+    "scene": "2-serve（煮えた具が光って提供・コンボ）",
+    "caption": "戳一戳就上菜的料理遊戲！"
+   },
+   {
+    "file": "screenshots/2.jpg",
+    "scene": "3-layers（3段の鍋で「まだ固い」・イライラ）",
+    "caption": "看起來都一樣…到底熟了沒？"
+   },
+   {
+    "file": "screenshots/3.jpg",
+    "scene": "1-title（トップ画面・8種類の具）",
+    "caption": "8種關東煮食材，熟的時間都不同"
+   },
+   {
+    "file": "screenshots/4.jpg",
+    "scene": "5-result（結果画面・売上）",
+    "caption": "經營小店，挑戰營業額紀錄"
+   },
+   {
+    "file": "screenshots/5.jpg",
+    "scene": "4-howto（あそびかた）",
+    "caption": "只要點一點的輕鬆經營遊戲"
+   }
+  ],
+  "feature_graphic": {
+   "file": "feature-graphic.png",
+   "title": "關東煮戳戳樂：便利商店關東煮",
+   "tagline": "戳一戳就上菜的料理遊戲！"
+  }
+ },
+ "id": {
+  "title_on_google_play": "Kedai Oden: Kuliner Jepang",
+  "game_language": "id",
+  "font": "Noto Sans",
+  "screenshots": [
+   {
+    "file": "screenshots/1.jpg",
+    "scene": "2-serve（煮えた具が光って提供・コンボ）",
+    "caption": "Game memasak Jepang: tusuk & sajikan!"
+   },
+   {
+    "file": "screenshots/2.jpg",
+    "scene": "3-layers（3段の鍋で「まだ固い」・イライラ）",
+    "caption": "Semua kelihatan sama… sudah matang belum?"
+   },
+   {
+    "file": "screenshots/3.jpg",
+    "scene": "1-title（トップ画面・8種類の具）",
+    "caption": "8 jenis oden, waktu matangnya beda-beda"
+   },
+   {
+    "file": "screenshots/4.jpg",
+    "scene": "5-result（結果画面・売上）",
+    "caption": "Kelola kedaimu dan pecahkan rekor penjualan"
+   },
+   {
+    "file": "screenshots/5.jpg",
+    "scene": "4-howto（あそびかた）",
+    "caption": "Game restoran mudah, cukup ketuk"
+   }
+  ],
+  "feature_graphic": {
+   "file": "feature-graphic.png",
+   "title": "Kedai Oden: Kuliner Jepang",
+   "tagline": "Game memasak Jepang: tusuk & sajikan!"
+  }
+ },
+ "ru-RU": {
+  "title_on_google_play": "Лавка одэн: японская еда",
+  "game_language": "ru",
+  "font": "Noto Sans",
+  "screenshots": [
+   {
+    "file": "screenshots/1.jpg",
+    "scene": "2-serve（煮えた具が光って提供・コンボ）",
+    "caption": "Кулинарная игра: протыкай и подавай!"
+   },
+   {
+    "file": "screenshots/2.jpg",
+    "scene": "3-layers（3段の鍋で「まだ固い」・イライラ）",
+    "caption": "Всё выглядит одинаково… уже сварилось?"
+   },
+   {
+    "file": "screenshots/3.jpg",
+    "scene": "1-title（トップ画面・8種類の具）",
+    "caption": "8 видов одэн, у каждого своё время"
+   },
+   {
+    "file": "screenshots/4.jpg",
+    "scene": "5-result（結果画面・売上）",
+    "caption": "Управляй лавкой и бей рекорд выручки"
+   },
+   {
+    "file": "screenshots/5.jpg",
+    "scene": "4-howto（あそびかた）",
+    "caption": "Простая игра про кафе — только касания"
+   }
+  ],
+  "feature_graphic": {
+   "file": "feature-graphic.png",
+   "title": "Лавка одэн: японская еда",
+   "tagline": "Кулинарная игра: протыкай и подавай!"
+  }
+ },
+ "vi": {
+  "title_on_google_play": "Quầy Oden: Món ăn Nhật Bản",
+  "game_language": "vi",
+  "font": "Noto Sans",
+  "screenshots": [
+   {
+    "file": "screenshots/1.jpg",
+    "scene": "2-serve（煮えた具が光って提供・コンボ）",
+    "caption": "Game nấu ăn Nhật: xiên thử và dọn món!"
+   },
+   {
+    "file": "screenshots/2.jpg",
+    "scene": "3-layers（3段の鍋で「まだ固い」・イライラ）",
+    "caption": "Trông giống hệt nhau… chín chưa nhỉ?"
+   },
+   {
+    "file": "screenshots/3.jpg",
+    "scene": "1-title（トップ画面・8種類の具）",
+    "caption": "8 món oden, mỗi món chín một kiểu"
+   },
+   {
+    "file": "screenshots/4.jpg",
+    "scene": "5-result（結果画面・売上）",
+    "caption": "Quản lý quầy và phá kỷ lục doanh thu"
+   },
+   {
+    "file": "screenshots/5.jpg",
+    "scene": "4-howto（あそびかた）",
+    "caption": "Game nhà hàng dễ chơi, chỉ cần chạm"
+   }
+  ],
+  "feature_graphic": {
+   "file": "feature-graphic.png",
+   "title": "Quầy Oden: Món ăn Nhật Bản",
+   "tagline": "Game nấu ăn Nhật: xiên thử và dọn món!"
+  }
+ },
+ "tr-TR": {
+  "title_on_google_play": "Oden Tezgâhı: Japon Yemeği",
+  "game_language": "tr",
+  "font": "Noto Sans",
+  "screenshots": [
+   {
+    "file": "screenshots/1.jpg",
+    "scene": "2-serve（煮えた具が光って提供・コンボ）",
+    "caption": "Japon yemek oyunu: dürt ve servis et!"
+   },
+   {
+    "file": "screenshots/2.jpg",
+    "scene": "3-layers（3段の鍋で「まだ固い」・イライラ）",
+    "caption": "Hepsi aynı görünüyor… pişti mi?"
+   },
+   {
+    "file": "screenshots/3.jpg",
+    "scene": "1-title（トップ画面・8種類の具）",
+    "caption": "8 çeşit oden, her birinin süresi farklı"
+   },
+   {
+    "file": "screenshots/4.jpg",
+    "scene": "5-result（結果画面・売上）",
+    "caption": "Tezgâhını işlet, satış rekorunu kır"
+   },
+   {
+    "file": "screenshots/5.jpg",
+    "scene": "4-howto（あそびかた）",
+    "caption": "Dokun yeter: kolay restoran oyunu"
+   }
+  ],
+  "feature_graphic": {
+   "file": "feature-graphic.png",
+   "title": "Oden Tezgâhı: Japon Yemeği",
+   "tagline": "Japon yemek oyunu: dürt ve servis et!"
+  }
+ },
+ "th": {
+  "title_on_google_play": "ร้านโอเด้ง: อาหารญี่ปุ่น",
+  "game_language": "th",
+  "font": "Noto Sans Thai",
+  "screenshots": [
+   {
+    "file": "screenshots/1.jpg",
+    "scene": "2-serve（煮えた具が光って提供・コンボ）",
+    "caption": "เกมทำอาหารญี่ปุ่น จิ้มแล้วเสิร์ฟ!"
+   },
+   {
+    "file": "screenshots/2.jpg",
+    "scene": "3-layers（3段の鍋で「まだ固い」・イライラ）",
+    "caption": "หน้าตาเหมือนกันหมด… สุกหรือยังนะ?"
+   },
+   {
+    "file": "screenshots/3.jpg",
+    "scene": "1-title（トップ画面・8種類の具）",
+    "caption": "โอเด้ง 8 ชนิด สุกไม่พร้อมกัน"
+   },
+   {
+    "file": "screenshots/4.jpg",
+    "scene": "5-result（結果画面・売上）",
+    "caption": "บริหารร้านแล้วทำลายสถิติยอดขาย"
+   },
+   {
+    "file": "screenshots/5.jpg",
+    "scene": "4-howto（あそびかた）",
+    "caption": "เกมร้านอาหารง่าย ๆ แค่แตะ"
+   }
+  ],
+  "feature_graphic": {
+   "file": "feature-graphic.png",
+   "title": "ร้านโอเด้ง: อาหารญี่ปุ่น",
+   "tagline": "เกมทำอาหารญี่ปุ่น จิ้มแล้วเสิร์ฟ!"
+  }
+ },
+ "ar": {
+  "title_on_google_play": "كشك الأودين: طعام ياباني",
+  "game_language": "ar",
+  "font": "Noto Sans Arabic",
+  "screenshots": [
+   {
+    "file": "screenshots/1.jpg",
+    "scene": "2-serve（煮えた具が光って提供・コンボ）",
+    "caption": "لعبة طبخ يابانية: اغرز وقدّم!"
+   },
+   {
+    "file": "screenshots/2.jpg",
+    "scene": "3-layers（3段の鍋で「まだ固い」・イライラ）",
+    "caption": "كلها تبدو متشابهة… هل نضجت؟"
+   },
+   {
+    "file": "screenshots/3.jpg",
+    "scene": "1-title（トップ画面・8種類の具）",
+    "caption": "8 أنواع من الأودين، لكل منها وقت نضج"
+   },
+   {
+    "file": "screenshots/4.jpg",
+    "scene": "5-result（結果画面・売上）",
+    "caption": "أدِر كشكك وحطّم رقم مبيعاتك القياسي"
+   },
+   {
+    "file": "screenshots/5.jpg",
+    "scene": "4-howto（あそびかた）",
+    "caption": "لعبة مطعم سهلة، فقط المس"
+   }
+  ],
+  "feature_graphic": {
+   "file": "feature-graphic.png",
+   "title": "كشك الأودين: طعام ياباني",
+   "tagline": "لعبة طبخ يابانية: اغرز وقدّم!"
+  }
+ }
+}
