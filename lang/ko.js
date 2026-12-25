@@ -43,7 +43,7 @@
   share: '📣 결과 공유', shareX: '𝕏에 게시', copied: '✅ 복사했어요',
   copyPrompt: '이 글을 복사해서 공유하세요',
   shareText: (score, stay, served, happy, cont) =>
-    `오뎅 콕콕에서 매출 ¥${score} (${stay})\n재료 ${served}개 · 만족한 손님 ${happy}명${cont ? ` · 이어하기 ${cont}번` : ''}\n#OdenTsunTsun`,
+    `오뎅 콕콕에서 매출 ¥${score} (${stay})\n재료 ${served}개 · 만족한 손님 ${happy}명${cont ? ` · 이어하기 ${cont}번` : ''}\n#OdenTsunTsun #techgym`,
   stayClosed: (sec) => `${sec}초 만에 폐점…`, stayDone: '영업 끝까지 완주!',
   empty: '비어 있음', tooFast: '너무 빨라요!', noOrder: '주문 없음', raw: '아직이에요…',
   combo: (n) => ` ${n}콤보`,

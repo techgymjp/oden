@@ -43,7 +43,7 @@
     share: '📣 Share result', shareX: 'Post on 𝕏', copied: '✅ Copied!',
     copyPrompt: 'Copy this text to share',
     shareText: (score, stay, served, happy, cont) =>
-      `I made ¥${score} in Oden Tsun-Tsun (${stay})\nServed ${served} items · ${happy} happy customers${cont ? ` · ${cont} continue${cont > 1 ? 's' : ''}` : ''}\n#OdenTsunTsun #おでんつんつん`,
+      `I made ¥${score} in Oden Tsun-Tsun (${stay})\nServed ${served} items · ${happy} happy customers${cont ? ` · ${cont} continue${cont > 1 ? 's' : ''}` : ''}\n#OdenTsunTsun #おでんつんつん #techgym`,
     stayClosed: (sec) => `closed after ${sec}s…`, stayDone: 'made it to closing!',
     empty: 'Empty', tooFast: 'Too fast!', noOrder: 'No order', raw: 'Not yet…',
     combo: (n) => ` x${n}`,

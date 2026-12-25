@@ -1008,8 +1008,8 @@
     return T().shareText(state.score.toLocaleString(), stay, state.served, state.happy, state.continues);
   }
 
-  // シェアするURL（紹介記事）
-  const SHARE_URL = 'https://techgym.jp/column/claude-code-game-oden/';
+  // シェアするURL（Web 版のゲーム。GitHub Pages）
+  const SHARE_URL = 'https://techgymjp.github.io/oden/';
   function gameUrl() { return SHARE_URL; }
 
   function setupShare() {

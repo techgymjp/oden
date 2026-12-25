@@ -43,7 +43,7 @@
     share: '📣 結果をシェア', shareX: '𝕏 でポスト', copied: '✅ コピーしました',
     copyPrompt: 'この文章をコピーしてシェアしてください',
     shareText: (score, stay, served, happy, cont) =>
-      `おでんつんつんで売上 ¥${score}（${stay}）\n提供 ${served} 個・満足したお客さん ${happy} 人${cont ? `・コンティニュー ${cont} 回` : ''}\n#おでんつんつん`,
+      `おでんつんつんで売上 ¥${score}（${stay}）\n提供 ${served} 個・満足したお客さん ${happy} 人${cont ? `・コンティニュー ${cont} 回` : ''}\n#おでんつんつん #techgym`,
     stayClosed: (sec) => `${sec}秒で閉店…`, stayDone: '完走！',
     empty: 'からっぽ', tooFast: 'つつきすぎ！', noOrder: '注文なし', raw: 'まだ固い…',
     combo: (n) => ` ${n}連`,

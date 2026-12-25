@@ -43,7 +43,7 @@
   share: '📣 Paylaş', shareX: '𝕏’te paylaş', copied: '✅ Kopyalandı!',
   copyPrompt: 'Paylaşmak için bu metni kopyala',
   shareText: (score, stay, served, happy, cont) =>
-    `Oden Tezgâhı’nda ¥${score} satış yaptım (${stay})\n${served} servis · ${happy} memnun müşteri${cont ? ` · ${cont} devam` : ''}\n#OdenTsunTsun`,
+    `Oden Tezgâhı’nda ¥${score} satış yaptım (${stay})\n${served} servis · ${happy} memnun müşteri${cont ? ` · ${cont} devam` : ''}\n#OdenTsunTsun #techgym`,
   stayClosed: (sec) => `${sec} saniyede kapandı…`, stayDone: 'kapanışa kadar!',
   empty: 'Boş', tooFast: 'Çok hızlı!', noOrder: 'Sipariş yok', raw: 'Daha pişmedi…',
   combo: (n) => ` x${n}`,

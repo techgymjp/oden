@@ -43,7 +43,7 @@
   share: '📣 Condividi', shareX: 'Pubblica su 𝕏', copied: '✅ Copiato!',
   copyPrompt: 'Copia questo testo per condividerlo',
   shareText: (score, stay, served, happy, cont) =>
-    `Ho incassato ¥${score} al Chiosco Oden (${stay})\n${served} ingredienti serviti · ${happy} clienti soddisfatti${cont ? ` · ${cont} continua` : ''}\n#OdenTsunTsun`,
+    `Ho incassato ¥${score} al Chiosco Oden (${stay})\n${served} ingredienti serviti · ${happy} clienti soddisfatti${cont ? ` · ${cont} continua` : ''}\n#OdenTsunTsun #techgym`,
   stayClosed: (sec) => `chiuso dopo ${sec} s…`, stayDone: 'fino alla chiusura!',
   empty: 'Vuoto', tooFast: 'Troppo in fretta!', noOrder: 'Non ordinato', raw: 'Non ancora…',
   combo: (n) => ` x${n}`,

@@ -43,7 +43,7 @@
   share: '📣 分享結果', shareX: '發佈到 𝕏', copied: '✅ 已複製',
   copyPrompt: '請複製這段文字來分享',
   shareText: (score, stay, served, happy, cont) =>
-    `我在關東煮戳戳樂賺了 ¥${score}（${stay}）\n端出 ${served} 個食材・滿意的客人 ${happy} 位${cont ? `・接關 ${cont} 次` : ''}\n#OdenTsunTsun`,
+    `我在關東煮戳戳樂賺了 ¥${score}（${stay}）\n端出 ${served} 個食材・滿意的客人 ${happy} 位${cont ? `・接關 ${cont} 次` : ''}\n#OdenTsunTsun #techgym`,
   stayClosed: (sec) => `${sec} 秒就關店…`, stayDone: '撐到打烊！',
   empty: '空的', tooFast: '戳太快！', noOrder: '沒人點', raw: '還沒熟…',
   combo: (n) => ` ${n}連擊`,

@@ -45,7 +45,7 @@
   share: '📣 مشاركة النتيجة', shareX: 'انشر على 𝕏', copied: '✅ تم النسخ!',
   copyPrompt: 'انسخ هذا النص لمشاركته',
   shareText: (score, stay, served, happy, cont) =>
-    `حققت مبيعات \u2066¥${score}\u2069 في كشك الأودين (${stay})\nقدّمت ${served} قطعة · ${happy} زبائن راضون${cont ? ` · متابعة ${cont} مرات` : ''}\n#OdenTsunTsun`,
+    `حققت مبيعات \u2066¥${score}\u2069 في كشك الأودين (${stay})\nقدّمت ${served} قطعة · ${happy} زبائن راضون${cont ? ` · متابعة ${cont} مرات` : ''}\n#OdenTsunTsun #techgym`,
   stayClosed: (sec) => `أُغلق بعد ${sec} ثانية…`, stayDone: 'حتى نهاية اليوم!',
   empty: 'فارغة', tooFast: 'سريع جدًا!', noOrder: 'غير مطلوبة', raw: 'لم تنضج بعد…',
   combo: (n) => ` x${n}`,

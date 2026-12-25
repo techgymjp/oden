@@ -43,7 +43,7 @@
   share: '📣 Teilen', shareX: 'Auf 𝕏 posten', copied: '✅ Kopiert!',
   copyPrompt: 'Kopiere diesen Text zum Teilen',
   shareText: (score, stay, served, happy, cont) =>
-    `¥${score} Umsatz am Oden-Stand (${stay})\n${served} serviert · ${happy} zufriedene Gäste${cont ? ` · ${cont}× fortgesetzt` : ''}\n#OdenTsunTsun`,
+    `¥${score} Umsatz am Oden-Stand (${stay})\n${served} serviert · ${happy} zufriedene Gäste${cont ? ` · ${cont}× fortgesetzt` : ''}\n#OdenTsunTsun #techgym`,
   stayClosed: (sec) => `nach ${sec} s geschlossen…`, stayDone: 'bis zum Feierabend!',
   empty: 'Leer', tooFast: 'Zu schnell!', noOrder: 'Nicht bestellt', raw: 'Noch nicht…',
   combo: (n) => ` x${n}`,

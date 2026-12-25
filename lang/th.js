@@ -43,7 +43,7 @@
   share: '📣 แชร์ผลลัพธ์', shareX: 'โพสต์ลง 𝕏', copied: '✅ คัดลอกแล้ว',
   copyPrompt: 'คัดลอกข้อความนี้เพื่อแชร์',
   shareText: (score, stay, served, happy, cont) =>
-    `ยอดขายของฉันในร้านโอเด้ง ¥${score} (${stay})\nเสิร์ฟ ${served} ชิ้น · ลูกค้าพอใจ ${happy} คน${cont ? ` · เล่นต่อ ${cont} ครั้ง` : ''}\n#OdenTsunTsun`,
+    `ยอดขายของฉันในร้านโอเด้ง ¥${score} (${stay})\nเสิร์ฟ ${served} ชิ้น · ลูกค้าพอใจ ${happy} คน${cont ? ` · เล่นต่อ ${cont} ครั้ง` : ''}\n#OdenTsunTsun #techgym`,
   stayClosed: (sec) => `ปิดร้านใน ${sec} วินาที…`, stayDone: 'อยู่จนปิดร้าน!',
   empty: 'ว่าง', tooFast: 'เร็วไป!', noOrder: 'ไม่มีคนสั่ง', raw: 'ยังไม่สุก…',
   combo: (n) => ` x${n}`,

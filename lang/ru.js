@@ -43,7 +43,7 @@
   share: '📣 Поделиться', shareX: 'Опубликовать в 𝕏', copied: '✅ Скопировано!',
   copyPrompt: 'Скопируй этот текст, чтобы поделиться',
   shareText: (score, stay, served, happy, cont) =>
-    `Моя выручка в «Лавке одэн» — ¥${score} (${stay})\nПодано: ${served} · довольных гостей: ${happy}${cont ? ` · продолжений: ${cont}` : ''}\n#OdenTsunTsun`,
+    `Моя выручка в «Лавке одэн» — ¥${score} (${stay})\nПодано: ${served} · довольных гостей: ${happy}${cont ? ` · продолжений: ${cont}` : ''}\n#OdenTsunTsun #techgym`,
   stayClosed: (sec) => `закрылась через ${sec} с…`, stayDone: 'до самого закрытия!',
   empty: 'Пусто', tooFast: 'Слишком быстро!', noOrder: 'Не заказано', raw: 'Ещё сырое…',
   combo: (n) => ` x${n}`,

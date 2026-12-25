@@ -43,7 +43,7 @@
   share: '📣 Chia sẻ', shareX: 'Đăng lên 𝕏', copied: '✅ Đã sao chép!',
   copyPrompt: 'Sao chép đoạn này để chia sẻ',
   shareText: (score, stay, served, happy, cont) =>
-    `Doanh thu của mình ở Quầy Oden: ¥${score} (${stay})\nĐã dọn ${served} món · ${happy} khách hài lòng${cont ? ` · chơi tiếp ${cont} lần` : ''}\n#OdenTsunTsun`,
+    `Doanh thu của mình ở Quầy Oden: ¥${score} (${stay})\nĐã dọn ${served} món · ${happy} khách hài lòng${cont ? ` · chơi tiếp ${cont} lần` : ''}\n#OdenTsunTsun #techgym`,
   stayClosed: (sec) => `đóng cửa sau ${sec} giây…`, stayDone: 'bán đến giờ đóng cửa!',
   empty: 'Trống', tooFast: 'Nhanh quá!', noOrder: 'Không ai gọi', raw: 'Chưa chín…',
   combo: (n) => ` x${n}`,

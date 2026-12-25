@@ -43,7 +43,7 @@
   share: '📣 Bagikan', shareX: 'Posting ke 𝕏', copied: '✅ Disalin!',
   copyPrompt: 'Salin teks ini untuk dibagikan',
   shareText: (score, stay, served, happy, cont) =>
-    `Penjualanku ¥${score} di Kedai Oden (${stay})\n${served} bahan disajikan · ${happy} pelanggan puas${cont ? ` · lanjut ${cont} kali` : ''}\n#OdenTsunTsun`,
+    `Penjualanku ¥${score} di Kedai Oden (${stay})\n${served} bahan disajikan · ${happy} pelanggan puas${cont ? ` · lanjut ${cont} kali` : ''}\n#OdenTsunTsun #techgym`,
   stayClosed: (sec) => `tutup setelah ${sec} detik…`, stayDone: 'sampai jam tutup!',
   empty: 'Kosong', tooFast: 'Terlalu cepat!', noOrder: 'Tidak dipesan', raw: 'Belum matang…',
   combo: (n) => ` x${n}`,
